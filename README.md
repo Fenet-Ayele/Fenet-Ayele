@@ -1,16 +1,32 @@
-## Hi there 👋
+ Hi, I'm Fenet Ayele🙋‍♀️
+ 
+Software Engineering Student 
 
-<!--
-**Fenet-Ayele/Fenet-Ayele** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineering student who enjoys learning how technology works and turning ideas into something useful.
+I'm currently exploring web development, improving my skills, and working on projects .
 
-Here are some ideas to get you started:
+ A Little About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-  Studying Software Engineering.
+-  Interested in web development and creating useful applications.
+-  Currently growing my skills in frontend and backend development.
+-  Learning by building projects and trying new things.
+-  Open to  collaboration, and new opportunities.
+
+Technologies I'm Learning & Using
+
+- HTML & CSS
+- JavaScript
+- React
+- Java
+
+ What I'm Working Towards
+
+- Becoming a better frontend developer.
+- Exploring backend development with Node.js and Express.
+- Building projects that solve real problems.
+- Growing through collaboration and practical experience.
+
+ Let's Connect
+
+-👉 GitHub: [@Fenet-Ayele](https://github.com/Fenet-Ayele)
